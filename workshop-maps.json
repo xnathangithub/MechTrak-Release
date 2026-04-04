@@ -1,0 +1,32 @@
+[
+  {
+    "id": "dribbling_challenge_1",
+    "name": "Dribbling Challenge",
+    "author": "Lethamyr",
+    "category": "dribbling",
+    "difficulty": 3,
+    "description": "An extremely unforgiving and challenging dribble run. The essential dribbling map for serious players.",
+    "thumbnail": "https://github.com/xnathangithub/MechTrakL-Release/releases/download/maps/dribbling_challenge_1_preview.jpg",
+    "download_url": "https://github.com/xnathangithub/MechTrakL-Release/releases/download/maps/dribbling_challenge_1.zip"
+  },
+  {
+    "id": "ice_rings",
+    "name": "Ice Rings",
+    "author": "Lethamyr",
+    "category": "aerial",
+    "difficulty": 2,
+    "description": "Train your aerial car control in this massive rings map. Can you find the hidden easter egg?",
+    "thumbnail": "https://github.com/xnathangithub/MechTrakL-Release/releases/download/maps/ice_rings_preview.jpg",
+    "download_url": "https://github.com/xnathangithub/MechTrakL-Release/releases/download/maps/ice_rings.zip"
+  },
+  {
+    "id": "aim_training_coco",
+    "name": "Aim Training",
+    "author": "CoCo",
+    "category": "shooting",
+    "difficulty": 2,
+    "description": "Improve your shot accuracy and aim with this dedicated aim training map.",
+    "thumbnail": "https://github.com/xnathangithub/MechTrakL-Release/releases/download/maps/aim_training_coco_preview.jpg",
+    "download_url": "https://github.com/xnathangithub/MechTrakL-Release/releases/download/maps/aim_training_coco.zip"
+  }
+]
