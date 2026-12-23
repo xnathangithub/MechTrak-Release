@@ -1,3 +1,3 @@
 # MechTrak-Release
-- Where you can download MechTrak setups executable.
-- Where MechTrak pulls MechTrak Plugin Releases.
+- Where you can download MechTrak executable.
+- Where Launcher downloads the MechTrak BakkesMod Plugin.
